@@ -1,0 +1,6 @@
+__pycache__/
+
+# Dosyalar çalıştırılınca oluşan çıktı dosyaları
+10-RegexVeJson/kisi.json
+11-WebIslemleri/users.json
+11-WebIslemleri/kitaplar.json

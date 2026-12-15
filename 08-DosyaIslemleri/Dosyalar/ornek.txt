@@ -1,0 +1,5 @@
+Birinci satır
+İkinci satır
+Üçüncü satır
+Sona eklenen satır
+r+ ile eklendi
