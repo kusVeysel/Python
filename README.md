@@ -94,6 +94,15 @@ Konular sırayla ilerler. Her dosya kendi başına çalıştırılabilir ve içi
 | 1-RequestsModulu | HTTP metotları ve durum kodları, GET/POST/PUT/PATCH/DELETE, params, headers, hata yönetimi, Session |
 | 2-BeautifulSoupModulu | HTML parse etme, find/find_all, CSS seçicileri, tablo verisi çekme, gerçek siteden veri çekme |
 
+## 12 - MySQL
+| Dosya | Özet |
+|---|---|
+| 1-Baglanti | MySQL'e bağlanma, cursor, veritabanlarını listeleme, bağlantı hatası yakalama |
+| 2-VeritabaniVeTablo | Veritabanı ve tablo oluşturma, veri tipleri, PRIMARY KEY, AUTO_INCREMENT, ALTER TABLE |
+| 3-VeriEkleme | INSERT, `%s` ile güvenli ekleme (SQL Injection), `commit()`, `executemany()` |
+| 4-VeriOkuma | SELECT, fetchall/fetchone, WHERE, LIKE, ORDER BY, LIMIT, COUNT/AVG, GROUP BY |
+| 5-GuncellemeVeSilme | UPDATE, DELETE, `rollback()` ile değişikliği geri alma |
+
 ## 12 - Projeler
 | Dosya | Özet |
 |---|---|
