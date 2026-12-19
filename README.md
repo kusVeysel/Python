@@ -103,6 +103,15 @@ Konular sırayla ilerler. Her dosya kendi başına çalıştırılabilir ve içi
 | 4-VeriOkuma | SELECT, fetchall/fetchone, WHERE, LIKE, ORDER BY, LIMIT, COUNT/AVG, GROUP BY |
 | 5-GuncellemeVeSilme | UPDATE, DELETE, `rollback()` ile değişikliği geri alma |
 
+## 13 - PostgreSQL
+| Dosya | Özet |
+|---|---|
+| 1-Baglanti | psycopg2 ile bağlanma, port/dbname, veritabanlarını listeleme, `with` kullanımı, bağlantı hatası |
+| 2-VeritabaniVeTablo | autocommit, USE yerine yeniden bağlanma, SERIAL, veri tipleri, information_schema |
+| 3-VeriEkleme | INSERT, `%s` ile güvenli ekleme, `commit()`, `RETURNING id`, `executemany()` |
+| 4-VeriOkuma | SELECT, fetchall/fetchone, WHERE, LIKE/ILIKE, ORDER BY, LIMIT, GROUP BY, RealDictCursor |
+| 5-GuncellemeVeSilme | UPDATE, DELETE ... RETURNING, `rollback()`, hatadan sonra rollback zorunluluğu |
+
 ## 12 - Projeler
 | Dosya | Özet |
 |---|---|
